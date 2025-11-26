@@ -1,0 +1,2 @@
+export default function Login(){ return ( <main className="container"><div className="card"><h2>Entrar</h2><div className="form-row"><label>Email</label><input type="email" placeholder="seu@email.com"/></div><div className="form-row"><label>Senha</label><input type="password" placeholder="Senha"/></div><button>Entrar</button></div></main> )
+}

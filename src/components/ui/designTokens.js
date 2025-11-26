@@ -1,0 +1,1 @@
+export const tokens={spacing:[4,8,16,24],radius:[8,12,16],colors:{primary:'#5e2bd6'}}

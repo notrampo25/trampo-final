@@ -1,0 +1,63 @@
+
+:root {
+  --trampo-purple: #6A2AD9;
+  --trampo-purple-dark: #3B1A74;
+  --trampo-lavender: #EDE6FA;
+  --trampo-orange: #FF6A00;
+  --trampo-black: #1A1A1A;
+  --trampo-radius: 16px;
+  --trampo-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+/* Global premium theme */
+body {
+  background: var(--trampo-lavender);
+  color: var(--trampo-black);
+  font-family: 'Inter', sans-serif;
+}
+
+.btn-solid {
+  background: var(--trampo-purple);
+  color: white;
+  padding: 14px 20px;
+  border-radius: var(--trampo-radius);
+  font-weight: 600;
+  transition: transform .15s;
+}
+.btn-solid:active {
+  transform: scale(.96);
+}
+
+.btn-orange {
+  background: var(--trampo-orange);
+  color: white;
+  padding: 14px 20px;
+  border-radius: var(--trampo-radius);
+  font-weight: 600;
+}
+
+.navbar {
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(12px);
+  border-radius: 22px;
+  padding: 12px;
+}
+
+.card-pro {
+  background: white;
+  border-radius: var(--trampo-radius);
+  padding: 20px;
+  box-shadow: var(--trampo-shadow);
+  transition: transform .2s;
+}
+.card-pro:hover {
+  transform: translateY(-4px);
+}
+
+.header-pro {
+  background: var(--trampo-purple-dark);
+  color: white;
+  padding: 32px;
+  border-radius: 0 0 var(--trampo-radius) var(--trampo-radius);
+}
+

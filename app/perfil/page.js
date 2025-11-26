@@ -1,0 +1,2 @@
+export default function Perfil(){ return ( <main className="container"><h2>Meu Perfil</h2><div className="card"><div style={{fontWeight:700}}>Usuario demo</div><div className="muted">demo@trampo.com</div></div></main> )
+}

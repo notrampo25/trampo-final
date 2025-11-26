@@ -1,0 +1,3 @@
+let store = [{id:'b1',pro:'Larissa P.',date:'2025-12-05',time:'09:00',status:'Confirmado'}]
+export async function GET(){ return new Response(JSON.stringify(store),{status:200,headers:{"content-type":"application/json"}}) }
+export async function POST(req){ try{ const b = await req.json(); b.id='b'+Math.random().toString(36).slice(2); store.push(b); return new Response(JSON.stringify({ok:true,b}),{status:201,headers:{"content-type":"application/json"}}) }catch(e){ return new Response(JSON.stringify({ok:false}),{status:400,headers:{"content-type":"application/json"}}) } }

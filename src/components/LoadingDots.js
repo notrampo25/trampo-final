@@ -1,0 +1,1 @@
+export default function LoadingDots(){ return (<div style={{display:'flex',gap:6,alignItems:'center'}}><div className='skel' style={{width:8,height:8,borderRadius:8}}></div><div className='skel' style={{width:8,height:8,borderRadius:8}}></div><div className='skel' style={{width:8,height:8,borderRadius:8}}></div></div>) }

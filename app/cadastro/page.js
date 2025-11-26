@@ -1,0 +1,2 @@
+export default function Cadastro(){ return ( <main className="container"><div className="card"><h2>Cadastro</h2><div className="form-row"><label>Nome</label><input placeholder="Seu nome"/></div><div className="form-row"><label>Email</label><input placeholder="Email"/></div><div className="form-row"><label>Senha</label><input placeholder="Senha"/></div><button>Criar conta</button></div></main> )
+}

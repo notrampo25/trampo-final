@@ -1,0 +1,2 @@
+export default function Navbar(){ return ( <nav className="bottom" role="navigation" aria-label="Main"><div className="tab">🏠<small>Inicio</small></div><div className="tab">❤<small>Favoritos</small></div><div className="tab">🔍<small>Pesquisar</small></div><div className="tab">👤<small>Perfil</small></div></nav> )
+}

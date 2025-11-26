@@ -1,0 +1,4 @@
+'use client'
+import { useState } from 'react'
+export default function Messages(){ const [msgs, setMsgs] = useState([ {id:1,from:'other',text:'Olá! Quando pode começar?'}, {id:2,from:'user',text:'Posso na segunda às 9h'} ]) const [text, setText] = useState('') function send(){ if(!text) return setMsgs(prev=>[...prev,{id:Date.now(),from:'user',text}]) setText('') setTimeout(()=> setMsgs(prev=>[...prev,{id:Date.now()+1,from:'other',text:'Perfeito, confirmado!'}]),800) } return ( <main className="container"><h2>Mensagens</h2><div className="card"><div className="chat-box"> {msgs.map(m=>(<div key={m.id} className={'msg '+(m.from==='user'?'user':'other')}>{m.text}</div>))} </div><div style={{display:'flex',gap:8,marginTop:8}}><input value={text} onChange={e=>setText(e.target.value)} placeholder="Escreva uma mensagem..." style={{flex:1}}/><button onClick={send}>Enviar</button></div></div></main> )
+}

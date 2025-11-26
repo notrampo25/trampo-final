@@ -1,0 +1,2 @@
+export async function POST(req){ try{ const body = await req.json() return new Response(JSON.stringify({ok:true,booking:body}),{status:201,headers:{"content-type":"application/json"}}) }catch(e){ return new Response(JSON.stringify({ok:false,error:'invalid'}),{status:400,headers:{"content-type":"application/json"}}) }
+}

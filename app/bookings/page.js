@@ -1,0 +1,3 @@
+import { useState, useEffect } from 'react'
+export default function Bookings(){ const [bookings, setBookings] = useState([]) useEffect(()=>{ fetch('/api/bookings').then(r=>r.json()).then(d=>setBookings(d)).catch(()=>setBookings([])) },[]) return ( <main className="container"><h2>Meus agendamentos</h2><div className="card"> {bookings.length===0? <p className="muted">Nenhum agendamento</p> : bookings.map(b=>( <div key={b.id} className="list-item"><div style={{flex:1}}><div style={{fontWeight:700}}>{b.pro}</div><div className="muted">{b.date} • {b.time}</div></div><div><small className="badge">{b.status||'Pendente'}</small></div></div> ))} </div></main> )
+}

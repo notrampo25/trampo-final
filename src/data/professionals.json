@@ -1,0 +1,22 @@
+[
+  {
+    "id": "p1",
+    "name": "Larissa P.",
+    "role": "Diarista",
+    "city": "São Paulo",
+    "distance": "0,5 km",
+    "rating": 4.9,
+    "reviews": 120,
+    "clients": 3000
+  },
+  {
+    "id": "p2",
+    "name": "Sonia Petri",
+    "role": "Serviços de Limpeza",
+    "city": "São Paulo",
+    "distance": "1,2 km",
+    "rating": 4.8,
+    "reviews": 860,
+    "clients": 3000
+  }
+]

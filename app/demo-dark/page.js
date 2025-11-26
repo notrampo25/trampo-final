@@ -1,0 +1,2 @@
+export default function DemoDark(){ return ( <main className="container"><h2>Demo Tema</h2><div className="card"><p>Use o botão 🌓 no topo para alternar entre claro/escuro. Preferência salva localmente.</p></div></main> )
+}
